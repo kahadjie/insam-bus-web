@@ -38,4 +38,4 @@ Aucune publicité, aucun suivi des étudiants, aucun historique de positions.
 INSAM BUS est conçue, développée et détenue par **Kenmoe Kahadjie Felix** (Bafoussam, Cameroun), et mise à la disposition de l'IUES/INSAM. Contact : voir la [politique de confidentialité](https://insam-bus.pages.dev/legal/privacy.html).
 
 ## Droits
-© 2026 Kenmoe Kahadjie Felix. Tous droits réservés. Ce dépôt contient seulement la version compilée du site ; le code source n'est pas public et aucune licence de réutilisation n'est accordée. Les composants tiers gardent leurs [licences](https://insam-bus.pages.dev/licences.txt). Données de carte © les contributeurs d'OpenStreetMap, fonds de carte OpenMapTiles et OpenFreeMap.
+© 2026 Kenmoe Kahadjie Felix. Tous droits réservés ([LICENSE](LICENSE)). Ce dépôt contient seulement la version compilée du site ; le code source n'est pas public et aucune licence de réutilisation n'est accordée. Les composants tiers gardent leurs [licences](https://insam-bus.pages.dev/licences.txt). Données de carte © les contributeurs d'OpenStreetMap, fonds de carte OpenMapTiles et OpenFreeMap.
